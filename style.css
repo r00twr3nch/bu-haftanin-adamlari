@@ -30,9 +30,6 @@ ul{list-style:none}
 .poster.photo .name[data-h="34"]{height:34cqw}
 .poster.photo .name[data-h="34"]+footer{height:16cqw}
 .poster.photo footer p{font-size:5.2cqw}
-.photo small{font-size:3cqw;font-weight:500;line-height:1.2}
-.photo small a{color:inherit}
-.photo a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .beam{transform-origin:205px 88px;transform:scale(var(--flash,1));opacity:var(--flash,1)}
 .title{--bg:#fff;--ink:#141a4a}
 .title .sheet{padding:1.6cqw 3cqw;display:flex;flex-direction:column;justify-content:space-between}

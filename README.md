@@ -5,7 +5,3 @@ Kaydırdıkça duvara afiş asılan, sıralaması olmayan haftalık duyuru sayfa
 Yayında: https://r00twr3nch.github.io/bu-haftanin-adamlari/
 
 Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. Yeni hafta için `index.html` içindeki tarihi, isimleri ve altlarındaki cümleleri değiştirin.
-
-## Fotoğraflar
-
-- `img/eko-fresh.jpg`: Eko Fresh, [Sven Mandel](https://commons.wikimedia.org/w/index.php?curid=170876580), CC BY-SA 4.0, kırpıldı
