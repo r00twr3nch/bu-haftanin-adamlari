@@ -9,7 +9,3 @@ Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. 
 ## Fotoğraflar
 
 - `img/eko-fresh.jpg`: Eko Fresh, [Sven Mandel](https://commons.wikimedia.org/w/index.php?curid=170876580), CC BY-SA 4.0, kırpıldı
-
-## Videolar
-
-İlyas, Gökhan Abi ve Cihat afişlerinde dizilerin resmî YouTube kanallarından gömülü videolar var.

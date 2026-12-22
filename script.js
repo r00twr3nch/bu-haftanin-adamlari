@@ -17,7 +17,6 @@ const ease = t => t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
 let stops = [];
 let current = 0;
 let frame = 0;
-let shown = 0;
 let previous = 0;
 
 function fitName(el) {
@@ -114,10 +113,6 @@ function render(s) {
 
   title.style.setProperty('--hint', s > LAST - 0.6 ? 0 : 1);
   const active = Math.round(s);
-  if (active !== shown) {
-    posters[shown - 1]?.querySelector('iframe')?.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', 'https://www.youtube-nocookie.com');
-    shown = active;
-  }
   [...nav.children].forEach((b, n) => {
     if (n + 1 === active) b.setAttribute('aria-current', 'true');
     else b.removeAttribute('aria-current');
