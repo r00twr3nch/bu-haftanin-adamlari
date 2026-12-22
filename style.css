@@ -25,9 +25,12 @@ ul{list-style:none}
 .flash .art{clip-path:inset(-10cqw 0 0)}
 .poster.video .art{position:relative;z-index:1;height:56.25cqw;margin:0;border:0;background:#000}
 .poster.video .name{margin-top:5cqw}
-.photo .art{height:86cqw;margin:0;object-fit:cover}
+.photo .art{overflow:hidden;height:86cqw;margin:0;object-fit:cover}
 .poster.photo .name{height:28cqw;margin:2.5cqw 6cqw 0}
 .poster.photo footer{height:21cqw;flex-direction:column;align-items:flex-start;justify-content:center;gap:1.6cqw}
+.photo .top{object-position:top;order:-1}
+.poster.photo .name[data-h="34"]{height:34cqw}
+.poster.photo .name[data-h="34"]+footer{height:16cqw}
 .photo small{font-size:3cqw;font-weight:500;line-height:1.2}
 .photo small a{color:inherit}
 .photo a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}

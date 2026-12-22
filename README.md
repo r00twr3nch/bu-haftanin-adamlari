@@ -13,4 +13,4 @@ Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. 
 
 ## Videolar
 
-Vartolu, Medet, İlyas, Gökhan Abi ve Cihat afişlerinde dizilerin resmî YouTube kanallarından gömülü videolar var.
+Medet, İlyas, Gökhan Abi ve Cihat afişlerinde dizilerin resmî YouTube kanallarından gömülü videolar var.
