@@ -21,7 +21,7 @@ let frame = 0;
 function fitName(el) {
   const isTitle = el.tagName === 'H1';
   const width = isTitle ? (narrow.matches ? 90 : 94) : 88;
-  const height = isTitle ? (narrow.matches ? 76 : 28) : 52;
+  const height = isTitle ? (narrow.matches ? 57 : 28) : Number(el.dataset.h || 52);
   const lines = [...el.children];
   const target = height / (lines.length * 1.01);
   for (const line of lines) {
@@ -47,12 +47,12 @@ function fitName(el) {
 function layout() {
   const vw = document.documentElement.clientWidth;
   const vh = document.getElementById('stage').clientHeight - NAV_HEIGHT;
-  const cols = narrow.matches ? 2 : 5;
+  const cols = narrow.matches ? 3 : 6;
   const p = Math.min(vw * 0.86, vh * 0.92 / 1.4);
   const h = p * 1.4;
   const gap = p * 0.13;
   const fullW = cols * p + (cols - 1) * gap;
-  const titleH = narrow.matches ? fullW * 1.05 : fullW / 3;
+  const titleH = narrow.matches ? fullW * 0.84 : fullW / 3;
   const rows = Math.ceil(posters.length / cols);
   const fullH = titleH + rows * (h + gap);
   const margin = Math.max(vw, vh) * 1.5;
@@ -72,7 +72,7 @@ function layout() {
     el.style.left = `${left}px`;
     el.style.top = `${top}px`;
     el.style.width = `${p}px`;
-    el.style.transform = `rotate(${TILT[i]}deg)`;
+    el.style.transform = `rotate(${TILT[i % TILT.length]}deg)`;
     stops.push({ x: left + p / 2, y: top + h / 2, z: 1 });
   });
   stops.push({
@@ -152,8 +152,8 @@ posters.forEach((el, i) => {
   el.append(roll);
   const button = document.createElement('button');
   button.type = 'button';
-  button.textContent = i + 1;
-  button.setAttribute('aria-label', `${i + 1}. ${el.querySelector('h2').getAttribute('aria-label')}`);
+  button.style.setProperty('--bg', el.style.getPropertyValue('--bg'));
+  button.setAttribute('aria-label', el.querySelector('h2').getAttribute('aria-label'));
   button.addEventListener('click', () => {
     const range = track.offsetHeight - innerHeight;
     scrollTo({ top: track.offsetTop + range * (i + 1) / LAST, behavior: 'smooth' });
