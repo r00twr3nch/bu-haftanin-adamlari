@@ -31,6 +31,7 @@ ul{list-style:none}
 .photo .top{object-position:top;order:-1}
 .poster.photo .name[data-h="34"]{height:34cqw}
 .poster.photo .name[data-h="34"]+footer{height:16cqw}
+.poster.photo footer p{font-size:5.2cqw}
 .photo small{font-size:3cqw;font-weight:500;line-height:1.2}
 .photo small a{color:inherit}
 .photo a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
