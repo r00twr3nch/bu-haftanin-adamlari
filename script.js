@@ -18,6 +18,7 @@ let stops = [];
 let current = 0;
 let frame = 0;
 let shown = 0;
+let previous = 0;
 
 function fitName(el) {
   const isTitle = el.tagName === 'H1';
@@ -123,16 +124,21 @@ function render(s) {
   });
 }
 
-function tick() {
+function tick(now) {
   const goal = position();
-  current += (goal - current) * 0.16;
+  const elapsed = previous ? now - previous : 16;
+  previous = now;
+  current += (goal - current) * (1 - Math.exp(-elapsed / 96));
   if (Math.abs(goal - current) < 0.0005) current = goal;
   render(current);
   frame = current === goal ? 0 : requestAnimationFrame(tick);
 }
 
 function wake() {
-  if (root.classList.contains('live') && !frame) frame = requestAnimationFrame(tick);
+  if (root.classList.contains('live') && !frame) {
+    previous = 0;
+    frame = requestAnimationFrame(tick);
+  }
 }
 
 function setup() {
