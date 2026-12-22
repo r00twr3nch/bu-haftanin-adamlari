@@ -8,7 +8,6 @@ Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. 
 
 ## Fotoğraflar
 
-- `img/celasun.jpg`: Kubilay Aka, [Serkan Yakın](https://commons.wikimedia.org/wiki/File:Kubilay_Aka.jpg), CC BY-SA 3.0, kırpıldı
 - `img/eko-fresh.jpg`: Eko Fresh, [Sven Mandel](https://commons.wikimedia.org/w/index.php?curid=170876580), CC BY-SA 4.0, kırpıldı
 
 ## Videolar
