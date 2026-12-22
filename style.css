@@ -15,21 +15,8 @@ ul{list-style:none}
 .name{font-weight:900;text-transform:uppercase;line-height:1.01;white-space:nowrap;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .name span{display:block;font-size:11cqw}
 .poster .sheet{display:flex;flex-direction:column}
-.poster .name{height:52cqw;margin:6cqw 6cqw 0}
-.art{display:block;width:100%;height:56cqw;margin-top:3cqw;overflow:visible}
-.poster footer{position:relative;z-index:1;height:23cqw;padding:0 6cqw;display:flex;align-items:center;gap:4cqw;background:var(--bg);margin-top:auto}
-.poster footer p{font-size:6.2cqw;line-height:1.2;font-weight:650;text-wrap:balance}
-.flip .name{order:2;margin:3cqw 6cqw 0}
-.flip .art{order:1;margin-top:6cqw}
-.flip footer{order:3}
-.flash .art{clip-path:inset(-10cqw 0 0)}
-.photo .art{overflow:hidden;height:86cqw;margin:0;object-fit:cover}
-.poster.photo .name{height:28cqw;margin:2.5cqw 6cqw 0}
-.poster.photo footer{height:21cqw;flex-direction:column;align-items:flex-start;justify-content:center;gap:1.6cqw}
-.photo .top{object-position:top;order:-1}
-.poster.photo .name[data-h="34"]{height:34cqw}
-.poster.photo .name[data-h="34"]+footer{height:16cqw}
-.poster.photo footer p{font-size:5.2cqw}
+.poster .name{height:36cqw;margin:3cqw 6cqw 0}
+.art{display:block;order:-1;width:100%;height:96cqw;object-fit:cover;object-position:top;overflow:hidden}
 .beam{transform-origin:205px 88px;transform:scale(var(--flash,1));opacity:var(--flash,1)}
 .title{--bg:#fff;--ink:#141a4a}
 .title .sheet{padding:1.6cqw 3cqw;display:flex;flex-direction:column;justify-content:space-between}

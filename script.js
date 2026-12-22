@@ -22,7 +22,7 @@ let previous = 0;
 function fitName(el) {
   const isTitle = el.tagName === 'H1';
   const width = isTitle ? (narrow.matches ? 90 : 94) : 88;
-  const height = isTitle ? (narrow.matches ? 57 : 28) : Number(el.dataset.h || 52);
+  const height = isTitle ? (narrow.matches ? 57 : 28) : 36;
   const lines = [...el.children];
   const target = height / (lines.length * 1.01);
   for (const line of lines) {

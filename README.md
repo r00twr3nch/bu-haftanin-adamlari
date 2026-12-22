@@ -4,4 +4,4 @@ Kaydırdıkça duvara afiş asılan, sıralaması olmayan haftalık duyuru sayfa
 
 Yayında: https://r00twr3nch.github.io/bu-haftanin-adamlari/
 
-Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. Yeni hafta için `index.html` içindeki tarihi, isimleri ve altlarındaki cümleleri değiştirin.
+Kurulum veya derleme yok, `index.html` dosyasını tarayıcıda açmak yeterli. Yeni hafta için `index.html` içindeki tarihi, isimleri ve görselleri değiştirin.
